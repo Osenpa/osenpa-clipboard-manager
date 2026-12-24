@@ -4,11 +4,11 @@
 
 Osenpa Clipboard Manager is a free Windows app that remembers what you copy. Press `Alt+V` to open the list, type a word you remember, choose the item and paste it into the program you were using.
 
-[Get Osenpa Clipboard Manager from Microsoft Store](https://apps.microsoft.com/detail/9PLS27LJP9Q5?cid=github-clipboard) | [EXE from GitHub Releases](https://github.com/Osenpa/osenpa-clipboard-manager/releases/latest) | [Product page](https://osenpa.com/osenpa-clipboard-manager)
+[Get Osenpa Clipboard Manager from the Microsoft Store](https://apps.microsoft.com/detail/9PLS27LJP9Q5?cid=github-clipboard) | [EXE from GitHub Releases](https://github.com/Osenpa/osenpa-clipboard-manager/releases/latest) | [Product page](https://osenpa.com/osenpa-clipboard-manager)
 
 ![The clipboard history with an image, a link and three texts](images/search-history.png)
 
-The app is free, without a paid version.
+The app is completely free; there is no paid version.
 
 ## Find an old copy
 
