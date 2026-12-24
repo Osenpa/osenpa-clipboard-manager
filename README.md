@@ -6,7 +6,7 @@ Osenpa Clipboard Manager is a free Windows app that remembers what you copy. Pre
 
 [Get Osenpa Clipboard Manager from Microsoft Store](https://apps.microsoft.com/detail/9PLS27LJP9Q5?cid=github-clipboard) | [EXE from GitHub Releases](https://github.com/Osenpa/osenpa-clipboard-manager/releases/latest) | [Product page](https://osenpa.com/osenpa-clipboard-manager)
 
-![Clipboard history filtered by the word reading](images/search-history.png)
+![The clipboard history with an image, a link and three texts](images/search-history.png)
 
 The app is free, without a paid version.
 
@@ -22,7 +22,7 @@ Pinned items and Favorites stay when the history is cleared. That makes them a g
 
 Put items into Clipboard Stack in the order you need them, then paste them one after another. It saves the trips back and forth when you fill in a form from a document.
 
-![Clipboard Stack with two titles waiting to be pasted](images/clipboard-stack.png)
+![Clipboard Stack with three items waiting to be pasted](images/clipboard-stack.png)
 
 ## Questions
 
@@ -46,7 +46,7 @@ Windows keeps up to 25 items and loses the ones you did not pin when the PC rest
 
 Windows 10 version 2004 or later, or Windows 11, on an x64 PC. The interface is available in 16 languages.
 
-The EXE is not signed. The [release page](https://github.com/Osenpa/osenpa-clipboard-manager/releases/latest) and the [downloads page](https://osenpa.com/downloads) show its SHA-256 with a VirusTotal report, so you can check the file before you run it.
+The EXE is not signed. The [release page](https://github.com/Osenpa/osenpa-clipboard-manager/releases/latest) and the [downloads page](https://osenpa.com/downloads) show its SHA-256 with a VirusTotal report, so you can check the file before you run it. If you are unsure, use the Microsoft Store version.
 
 ## Review
 
