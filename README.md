@@ -2,17 +2,17 @@
 
 # Osenpa Clipboard Manager
 
-Osenpa Clipboard Manager is a free Windows app that remembers what you copy. Press `Alt+V`, type a word you remember and paste the text, link or image again.
+Osenpa Clipboard Manager is a free Windows app that remembers what you copy. Press `Alt+V` to open the list, type a word you remember, choose the item and paste it into the program you were using.
 
 [Get Osenpa Clipboard Manager from Microsoft Store](https://apps.microsoft.com/detail/9PLS27LJP9Q5?cid=github-clipboard) | [Standalone EXE with SHA-256](https://osenpa.com/downloads) | [Product page](https://osenpa.com/osenpa-clipboard-manager)
 
 ![Clipboard history filtered by the word reading](images/search-history.png)
 
-Free and closed-source. The app has no paid version.
+The app is free, without a paid version.
 
 ## Find an old copy
 
-The history keeps up to 1,000 items and clears old ones after 24 hours. Both numbers can be changed in Settings. You can filter the list by text, link, image or file.
+The history keeps up to 1,000 items, for 24 hours unless you change that in Settings. You can filter the list by text, link, image or file.
 
 Pinned items and Favorites stay when the history is cleared. That makes them a good place for an address, a standard reply or anything else you paste every week.
 
@@ -32,11 +32,11 @@ On your PC. It is never uploaded, and it does not sync to other computers. The a
 
 ### Is the history encrypted?
 
-The normal history is not. Text in Locked Notes is encrypted and needs a PIN.
+History, Favorites and file snapshots are not encrypted. Text in Locked Notes is encrypted and needs a PIN.
 
 ### Can I keep passwords out of it?
 
-You can exclude programs, such as your password manager, and certain formats. Turn on filters in Settings to use this.
+You can exclude programs and formats, but detection does not work in every app. Do not rely on it for passwords.
 
 ### How is it different from Win+V?
 
@@ -46,12 +46,18 @@ Windows keeps up to 25 items and loses the ones you did not pin when the PC rest
 
 Windows 10 version 2004 or later, or Windows 11, on an x64 PC. The interface is available in 16 languages.
 
-The EXE is not signed. Before you run it, compare its SHA-256 with the value on the [downloads page](https://osenpa.com/downloads).
+The EXE is not signed. The [downloads page](https://osenpa.com/downloads) has its SHA-256 and a VirusTotal report, so you can check the file before you run it.
+
+## Review
+
+[Softpedia](https://www.softpedia.com/get/Office-tools/Clipboard/VeilClip.shtml) reviewed Osenpa Clipboard Manager.
 
 ## Help and bug reports
 
 Write to support@osenpa.com or [open an issue](https://github.com/Osenpa/osenpa-clipboard-manager/issues). Hide private clips before you share a screenshot.
 
 What changed in each version is in the [release notes](https://osenpa.com/releases).
+
+Osenpa Clipboard Manager is closed-source. Its description and issue tracker are here.
 
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
