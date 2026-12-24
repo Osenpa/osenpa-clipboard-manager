@@ -4,7 +4,7 @@
 
 Osenpa Clipboard Manager is a free Windows app that remembers what you copy. Press `Alt+V` to open the list, type a word you remember, choose the item and paste it into the program you were using.
 
-[Get Osenpa Clipboard Manager from Microsoft Store](https://apps.microsoft.com/detail/9PLS27LJP9Q5?cid=github-clipboard) | [Standalone EXE with SHA-256](https://osenpa.com/downloads) | [Product page](https://osenpa.com/osenpa-clipboard-manager)
+[Get Osenpa Clipboard Manager from Microsoft Store](https://apps.microsoft.com/detail/9PLS27LJP9Q5?cid=github-clipboard) | [EXE from GitHub Releases](https://github.com/Osenpa/osenpa-clipboard-manager/releases/latest) | [Product page](https://osenpa.com/osenpa-clipboard-manager)
 
 ![Clipboard history filtered by the word reading](images/search-history.png)
 
@@ -46,7 +46,7 @@ Windows keeps up to 25 items and loses the ones you did not pin when the PC rest
 
 Windows 10 version 2004 or later, or Windows 11, on an x64 PC. The interface is available in 16 languages.
 
-The EXE is not signed. The [downloads page](https://osenpa.com/downloads) has its SHA-256 and a VirusTotal report, so you can check the file before you run it.
+The EXE is not signed. The [release page](https://github.com/Osenpa/osenpa-clipboard-manager/releases/latest) and the [downloads page](https://osenpa.com/downloads) show its SHA-256 with a VirusTotal report, so you can check the file before you run it.
 
 ## Review
 
@@ -58,6 +58,6 @@ Write to support@osenpa.com or [open an issue](https://github.com/Osenpa/osenpa-
 
 What changed in each version is in the [release notes](https://osenpa.com/releases).
 
-Osenpa Clipboard Manager is closed-source. Its description and issue tracker are here.
+Osenpa Clipboard Manager is closed-source. Here you find its description, the issue tracker and the installer under Releases, and no source code.
 
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
