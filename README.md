@@ -60,4 +60,6 @@ What changed in each version is in the [release notes](https://osenpa.com/releas
 
 Osenpa Clipboard Manager is closed-source. Here you find its description, the issue tracker and the installer under Releases, and no source code.
 
+Also by Osenpa: [Osenpa Auto Clicker](https://github.com/Osenpa/osenpa-auto-clicker) repeats clicks and recorded steps. [All 11 apps](https://github.com/Osenpa)
+
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
